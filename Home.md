@@ -40,6 +40,8 @@ While on any page of the site:
 I can log out of my account and be redirected to the home page displaying the products already there.
 So that I can easily log out to keep my information secure.
 While logged out I can still view listings, see comments/reviews, and can still add to my cart but can’t purchase in checkout unless the user is logged in.
+
+
  
 
 
@@ -50,4 +52,6 @@ Users will be able to see the total price of all the items that they have added 
 Users will be able to edit quantities of items in the cart
 Users will be able to remove items from the cart
 Once the user has completed checkout, they will get an order confirmation
+
+
 
