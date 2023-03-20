@@ -21,8 +21,10 @@ Products: {
     singleProduct: {
       productData,
       productImages: [imagesData],
-      seller data
-    }
+      User: {
+         sellerData,
+        },
+    },
   },
 Reviews: {
     productReviews: {
