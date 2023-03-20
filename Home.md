@@ -1,9 +1,8 @@
-Welcome to the SamMart wiki!
-User Stories
+Welcome to the PrehistoricMart wiki!
+Feature List
 
- Users
-
- Sign Up
+Users
+## Sign Up
 
 As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 When I'm on the `/signup` page:
@@ -51,12 +50,8 @@ A registered user will be able to list different types of Prehistoric Animals fo
 Items listed for sale will have reviews from other users posted.
 A user needs to register or log in to create a review 
 A user can delete a review they posted.
-A user sees the overall average customer rating review plus the quality, value and satisfaction (if enough time)
+A user sees the overall average customer rating review plus the quality, value, and satisfaction (if enough time)
 
-
-
-
- 
 # Orders
 Users will need to be logged in in order to complete the checkout process and place an order.
 Once an order is converted then the users can see their previous or past orders.
@@ -68,6 +63,16 @@ Users will be able to see the total price of all the items that they have added 
 Users will be able to edit quantities of items in the cart
 Users will be able to remove items from the cart
 Once the user has completed checkout, they will get an order confirmation
+
+## Search 
+
+The search feature is available sitewide for any user
+Search will display results for items upon lookup
+If an item does not exist, then the user(s) will see a "No such results found"
+If the item does exist, then the user will see a list of all items that match the description.
+
+
+
 
 
 
