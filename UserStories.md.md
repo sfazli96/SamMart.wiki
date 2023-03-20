@@ -33,7 +33,7 @@ Sign Up
       I can log out of my account and be redirected to a page displaying recent FauxTweets.
       So that I can easily log out to keep my information secure.
 
-## Reviews 
+## Prehistoric Reviews 
  Create Reviews 
 - As a logged-in user, I want to be able to post a new review on the product of the prehistoric animal
 - When I'm on the POST /api/product/:id/reviews (not on their own listing): 
@@ -42,26 +42,26 @@ Sign Up
  Get Reviews
 - As a logged-in user or logged-out user, I want to be able to view all reviews that belong to the listing specified by id GET /api/product/:id/reviews
 
- Edit Reviews
+ Edit Prehistoric Animal Reviews
 - As a logged-in user, I want to be able to edit my reviews by clicking an Edit button associated with the review anywhere that review appears. 
 - When I'm on the /reviews, /reviews/:id, or /product/:id/reviews, I can click on "Edit" to make permanent changes to reviews I have posted. 
 - I can also edit my review rating and it should update the average rating of all reviews whether I made 1 star or 5 stars or delete the review.
 
- Delete Reviews
+ Delete Prehistoric Animal Reviews
 - A logged-in user, may delete one of their own review that they see a listing within causing a refresh/redirect DELETE /api/reviews/:id
 
-## Products/Listings
+## Prehistoric Products/Listings
  Create product 
 - A logged-in user can create/post a product of a prehistoric animal, POST /api/products
 
- Get products/Listings
+ Get Prehistoric products/Listings
 - A user whether logged in or not can still view the individual product, GET /api/products/:productId
 - A user whether logged in or not can still view ALL the products, GET /api/products
 
- Edit Products/Listings
+ Edit Prehistoric Products/Listings
 - A user ONLY when logged in can edit their own products and no one else, PUT /api/products/:productId
 
- Delete Products/Listings
+ Delete Prehistoric Products/Listings
 - A logged-in user may delete one of their own product that they see a listing without causing a refresh (only redirect to the home page). DELETE /api/listing/:id
 
 ## Shopping Cart 
@@ -75,7 +75,7 @@ Sign Up
  Edit and Remove the Cart
 - Change the quantity in the cart and remove the product GET /api/cart/:id
 
-## Search (Partial)
+## Search Prehistoric Animals(Partial)
  Get Search
 - A user can search for specific types of prehistoric animals like categories, names, etc, GET /api/searchAnimals.
 
