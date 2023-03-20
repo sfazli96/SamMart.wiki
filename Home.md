@@ -52,7 +52,7 @@ A user needs to register or log in to create a review
 A user can delete a review they posted.
 A user sees the overall average customer rating review plus the quality, value, and satisfaction (if enough time)
 
-# Orders
+## Orders
 Users will need to be logged in in order to complete the checkout process and place an order.
 Once an order is converted then the users can see their previous or past orders.
 
