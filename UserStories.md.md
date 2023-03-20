@@ -33,3 +33,10 @@ Sign Up
       I can log out of my account and be redirected to a page displaying recent FauxTweets.
       So that I can easily log out to keep my information secure.
 
+## Reviews 
+# Create Reviews 
+- As a logged in user, I want to be able to post a new review on the product of the prehistoric animal
+- When I'm on the POST /api/product/:id/reviews page (not on there own listing): 
+      I can write and submit a new review.
+      
+# 
