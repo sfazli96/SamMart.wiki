@@ -41,9 +41,12 @@ So that I can easily log out to keep my information secure.
 While logged out I can still view listings, see comments/reviews, and can still add to my cart but can’t purchase in checkout unless the user is logged in.
 
 
-## Products/Prehistoric Animal Listings
+## Products/Prehistoric Animal Listings (I think partial)
 
 A registered user will be able to list different types of Prehistoric Animals for sale. Registered users will be able to edit the listing for the item that they listed. Registered users will be able to delete their listing if they choose to Users will set a number of items in inventory.
+
+## Bookings (Maybe)
+A registered user will be able to book an appointment for their services. They can manage their upcoming and past service appointments. 
 
 ## Reviews 
 
@@ -58,7 +61,7 @@ Once an order is converted then the users can see their previous or past orders.
 
 ## Shopping Cart
 
-Any user should be able to add items to the shopping cart, to the checkout user need to login
+Any user should be able to add items to the shopping cart, to checkout user need to login
 Users will be able to see the total price of all the items that they have added to the cart
 Users will be able to edit quantities of items in the cart
 Users will be able to remove items from the cart
