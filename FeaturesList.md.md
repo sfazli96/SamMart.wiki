@@ -40,12 +40,7 @@ I can log out of my account and be redirected to the home page displaying the pr
 So that I can easily log out to keep my information secure.
 While logged out I can still view listings, see comments/reviews, and can still add to my cart but can’t purchase in checkout unless the user is logged in.
 
-
-## Products/Prehistoric Animal Listings (I think partial)
-
-A registered user will be able to list different types of Prehistoric Animals for sale. Registered users will be able to edit the listing for the item that they listed. Registered users will be able to delete their listing if they choose to Users will set a number of items in inventory.
-
-## Bookings (Maybe)
+## Bookings 
 A registered user will be able to book an appointment for their services. They can manage their upcoming and past service appointments. 
 
 ## Reviews 
