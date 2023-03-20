@@ -22,21 +22,67 @@ Sign Up
 
 - So that I can try again without needing to refill forms I entered valid data into.
 # Demo User
-- As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
+- As an unregistered and unauthorized user, I would like an easy-to-find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
 - When I'm on either the /signup or /login pages:
 - I can click on a Demo User button to log me in and allow me access as a normal user.
 - So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 # Log Out
-- As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+- As a logged-in user, I want to log out via an easy-to-find log-out button on the navigation bar.
 - While on any page of the site: 
       I can log out of my account and be redirected to a page displaying recent FauxTweets.
       So that I can easily log out to keep my information secure.
 
 ## Reviews 
  Create Reviews 
-- As a logged in user, I want to be able to post a new review on the product of the prehistoric animal
-- When I'm on the POST /api/product/:id/reviews page (not on there own listing): 
+- As a logged-in user, I want to be able to post a new review on the product of the prehistoric animal
+- When I'm on the POST /api/product/:id/reviews (not on their own listing): 
       I can write and submit a new review.
       
-# 
+ Get Reviews
+- As a logged-in user or logged-out user, I want to be able to view all reviews that belong to the listing specified by id GET /api/product/:id/reviews
+
+ Edit Reviews
+- As a logged-in user, I want to be able to edit my reviews by clicking an Edit button associated with the review anywhere that review appears. 
+- When I'm on the /reviews, /reviews/:id, or /product/:id/reviews, I can click on "Edit" to make permanent changes to reviews I have posted. 
+- I can also edit my review rating and it should update the average rating of all reviews whether I made 1 star or 5 stars or delete the review.
+
+ Delete Reviews
+- A logged-in user, may delete one of their own review that they see a listing within causing a refresh/redirect DELETE /api/reviews/:id
+
+## Products/Listings
+ Create product 
+- A logged-in user can create/post a product of a prehistoric animal, POST /api/products
+
+ Get products/Listings
+- A user whether logged in or not can still view the individual product, GET /api/products/:productId
+- A user whether logged in or not can still view ALL the products, GET /api/products
+
+ Edit Products/Listings
+- A user ONLY when logged in can edit their own products and no one else, PUT /api/products/:productId
+
+ Delete Products/Listings
+- A logged-in user may delete one of their own product that they see a listing without causing a refresh (only redirect to the home page). DELETE /api/listing/:id
+
+## Shopping Cart 
+ Create Cart
+- A logged-in user can create/post a product so it shows in the shopping cart. POST /api/order Same post route as Orders post table.
+
+ Get Cart
+- A logged-in user can see what is in their shopping cart but if they press checkout then the cart is empty and they can't check out anything.
+- When a user is logged off as they are looking in their cart they CAN't checkout and purchase the order. GET /api/cart
+
+ Edit and Remove the Cart
+- Change the quantity in the cart and remove the product GET /api/cart/:id
+
+## Search (Partial)
+ Get Search
+- A user can search for specific types of prehistoric animals like categories, names, etc, GET /api/searchAnimals.
+
+ Post Search
+- A user logged in can create/post a search product POST /api/searchAnimals
+
+ 
+ 
+
+
