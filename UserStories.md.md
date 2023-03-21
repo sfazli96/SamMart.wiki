@@ -33,7 +33,7 @@ Sign Up
       I can log out of my account and be redirected to a page displaying recent FauxTweets.
       So that I can easily log out to keep my information secure.
 
-## Prehistoric Reviews 
+## Prehistoric Reviews (1st feature FULL CRUD)
  Create Reviews 
 - As a logged-in user, I want to be able to post a new review on the product of the prehistoric animal
 - When I'm on the POST /api/product/:id/reviews (not on their own listing): 
@@ -50,7 +50,7 @@ Sign Up
  Delete Prehistoric Animal Reviews
 - A logged-in user, may delete one of their own review that they see a listing within causing a refresh/redirect DELETE /api/reviews/:id
 
-## Shopping Cart 
+## Shopping Cart (2nd FULL CRUD)
  Create Cart
 - A logged-in user can create/post a product so it shows in the shopping cart. POST /api/order Same post route as Orders post table.
 
@@ -61,7 +61,7 @@ Sign Up
  Edit and Remove the Cart
 - Change the quantity in the cart and remove the product GET /api/cart/:id
 
-## Favorites 
+## Favorites (3rd feature)
  Create a Favorites 
  - A logged-in user can create/post a there favorite prehistoric animal product that they want to buy later. 
  - If a different user is logged in they cant edit the favorites that another user has done.
@@ -74,7 +74,7 @@ Sign Up
  Edit or Remove Favorites 
  - A logged-in user can remove their favorites that they don't like or don't want.
 
-## Prehistoric Booking 
+## Prehistoric Booking (4th feature partial CRUD)
  Create a booking 
 - A logged-in user can create/post a booking of a prehistoric animal for a grooming salon, POST /api/grooming/bookings
 
@@ -88,6 +88,7 @@ Sign Up
  Get Prehistoric products/Listings 
 - A user whether logged in or not can still view the individual product, GET /api/products/:productId
 - A user whether logged in or not can still view ALL the products, GET /api/products
+- A user can't edit or delete the product BUT they can make a review on it and add it to there favorites page.
 
 
 ## Search Prehistoric Animals(Bonus Partial)
