@@ -41,7 +41,13 @@ So that I can easily log out to keep my information secure.
 While logged out I can still view listings, see comments/reviews, and can still add to my cart but can’t purchase in checkout unless the user is logged in.
 
 ## Bookings 
-A registered user will be able to book an appointment for their services. They can manage their upcoming and past service appointments. 
+As a registered user, I want to be able to schedule and manage appointments for services offered by PrehistoricMart. 
+As a registered user, I can manage their upcoming and past service appointments.
+When I'm logged in:
+I can browse through a list of available dates and descriptions of the bookings
+I can select a variety of available appointments on a calendar
+After I chose the available time slot and confirm my appointment by filling out a form with information and payment details to go into the cart and then the orders page.
+
 
 ## Reviews 
 
