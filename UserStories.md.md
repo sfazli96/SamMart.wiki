@@ -52,13 +52,13 @@ Sign Up
 
 ## Prehistoric Booking 
  Create a booking 
-- A logged-in user can create/post a booking of a prehistoric animal for a grooming salon, POST /api/products
+- A logged-in user can create/post a booking of a prehistoric animal for a grooming salon, POST /api/grooming/bookings
 
  Get all Booking or their booking 
-- A logged-in user can get their current booking that they made or they can look at all the bookings.
+- A logged-in user can get their current booking that they made or they can look at all the bookings. GET /api/grooming/bookings/:id
 
  Delete their booking 
-- A logged-in user can delete an existing booking that they ONLY own.
+- A logged-in user can delete an existing booking that they ONLY own. DELETE /api/grooming/bookings/:id
 
 ## Shopping Cart 
  Create Cart
