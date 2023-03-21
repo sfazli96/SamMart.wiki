@@ -58,9 +58,12 @@ Once the user has completed checkout, they will get an order confirmation
 ## Favorites (3rd feature) 
 
 Any logged-in user should be able to add a favorite prehistoric animal that they like from the products page.
-As a registered user, I should be able to see the recent favorites that I added to the favorites page.
+As a registered user, I should see the recent favorites I added to the favorites page.
 As a registered user, I want to be able to edit my favorites on my favorites page.
 As a registered user, I want to be able to delete my favorites if I don't like them as well.
+The favorites page will display a list of all the items that the user has favorited, like thumbnail image, name, price, and link to items details.
+The favorites will also be saved on the user account, so they can access them from almost any device or browser, even after logging out and signing back in.
+
 
 
 ## Bookings (4th feature)
