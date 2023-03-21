@@ -50,16 +50,6 @@ Sign Up
  Delete Prehistoric Animal Reviews
 - A logged-in user, may delete one of their own review that they see a listing within causing a refresh/redirect DELETE /api/reviews/:id
 
-## Prehistoric Booking 
- Create a booking 
-- A logged-in user can create/post a booking of a prehistoric animal for a grooming salon, POST /api/grooming/bookings
-
- Get all Booking or their booking 
-- A logged-in user can get their current booking that they made or they can look at all the bookings. GET /api/grooming/bookings/:id
-
- Delete their booking 
-- A logged-in user can delete an existing booking that they ONLY own. DELETE /api/grooming/bookings/:id
-
 ## Shopping Cart 
  Create Cart
 - A logged-in user can create/post a product so it shows in the shopping cart. POST /api/order Same post route as Orders post table.
@@ -71,18 +61,41 @@ Sign Up
  Edit and Remove the Cart
 - Change the quantity in the cart and remove the product GET /api/cart/:id
 
-## Search Prehistoric Animals(Partial)
- Get Search
-- A user can search for specific types of prehistoric animals like categories, names, etc, GET /api/searchAnimals.
+## Favorites 
+ Create a Favorites 
+ - A logged-in user can create/post a there favorite prehistoric animal product that they want to buy later. 
+ - If a different user is logged in they cant edit the favorites that another user has done.
+ 
+ Get Favorites 
+ - A logged-in user can see what is in their favorites on their my profiles page.
+ - They can click on their favorites and go to the product page and checkout from there.
+ - A logged-in user can have multiple favorites of prehistoric animals or products
 
- Post Search
-- A user logged in can create/post a search product POST /api/searchAnimals
+ Edit or Remove Favorites 
+ - A logged-in user can remove their favorites that they don't like or don't want.
 
-## Products (Only read and get, seed data maybe)
+## Prehistoric Booking 
+ Create a booking 
+- A logged-in user can create/post a booking of a prehistoric animal for a grooming salon, POST /api/grooming/bookings
+
+ Get all Booking or their booking 
+- A logged-in user can get their current booking that they made or they can look at all the bookings. GET /api/grooming/bookings/:id
+
+ Delete their booking 
+- A logged-in user can delete an existing booking that they ONLY own. DELETE /api/grooming/bookings/:id
+
+## Products (Only read and get, seed data)
  Get Prehistoric products/Listings 
 - A user whether logged in or not can still view the individual product, GET /api/products/:productId
 - A user whether logged in or not can still view ALL the products, GET /api/products
 
+
+## Search Prehistoric Animals(Bonus Partial)
+ Get Search
+- A user can search for specific types of prehistoric animals like categories, names, etc, GET /api/searchAnimals.
+
+ Post Search (Bonus)
+- A user logged in can create/post a search product POST /api/searchAnimals
  
  
 
