@@ -55,20 +55,27 @@ Users will be able to edit quantities of items in the cart
 Users will be able to remove items from the cart
 Once the user has completed checkout, they will get an order confirmation
 
+## Favorites (3rd feature) 
+
+Any logged-in user should be able to add a favorite prehistoric animal that they like from the products page.
+As a registered user, I should be able to see the recent favorites that I added to the favorites page.
+As a registered user, I want to be able to edit my favorites on my favorites page.
+As a registered user, I want to be able to delete my favorites if I don't like them as well.
+
+
 ## Bookings 
 As a registered user, I want to be able to schedule and manage appointments for services offered by PrehistoricMart. 
 As a registered user, I can manage their upcoming and past service appointments.
 When I'm logged in:
 I can browse through a list of available dates and descriptions of the bookings
 I can select a variety of available appointments on a calendar
-After I chose the available time slot and confirm my appointment by filling out a form with information and payment details to go into the cart and then the orders page.
+After I chose the available time slot and confirmed my appointment by filling out a form with information and payment details to go into the cart and then the orders page.
 
 
 
 ## Orders (Bonus Feature)
 Users will need to be logged in in order to complete the checkout process and place an order.
 Once an order is converted then the users can see their previous or past orders.
-
 
 ## Search (Bonus)
 
