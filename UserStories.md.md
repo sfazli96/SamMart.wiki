@@ -60,13 +60,6 @@ Sign Up
  Delete their booking 
 - A logged-in user can delete an existing booking that they ONLY own.
 
-
-## Products (Only read and get)
- Get Prehistoric products/Listings 
-- A user whether logged in or not can still view the individual product, GET /api/products/:productId
-- A user whether logged in or not can still view ALL the products, GET /api/products
-
-
 ## Shopping Cart 
  Create Cart
 - A logged-in user can create/post a product so it shows in the shopping cart. POST /api/order Same post route as Orders post table.
@@ -84,6 +77,11 @@ Sign Up
 
  Post Search
 - A user logged in can create/post a search product POST /api/searchAnimals
+
+## Products (Only read and get, seed data maybe)
+ Get Prehistoric products/Listings 
+- A user whether logged in or not can still view the individual product, GET /api/products/:productId
+- A user whether logged in or not can still view ALL the products, GET /api/products
 
  
  
