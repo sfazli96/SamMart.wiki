@@ -63,7 +63,7 @@ As a registered user, I want to be able to edit my favorites on my favorites pag
 As a registered user, I want to be able to delete my favorites if I don't like them as well.
 
 
-## Bookings 
+## Bookings (4th feature)
 As a registered user, I want to be able to schedule and manage appointments for services offered by PrehistoricMart. 
 As a registered user, I can manage their upcoming and past service appointments.
 When I'm logged in:
