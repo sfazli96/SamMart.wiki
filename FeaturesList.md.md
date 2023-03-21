@@ -70,8 +70,8 @@ The favorites will also be saved on the user account, so they can access them fr
 As a registered user, I want to be able to schedule and manage appointments for services offered by PrehistoricMart. 
 As a registered user, I can manage their upcoming and past service appointments.
 When I'm logged in:
-I can browse through a list of available dates and descriptions of the bookings
-I can select a variety of available appointments on a calendar
+I can browse through a list of available dates and descriptions of the bookings.
+I can select a variety of available appointments on a calendar.
 After I chose the available time slot and confirmed my appointment by filling out a form with information and payment details to go into the cart and then the orders page.
 
 
