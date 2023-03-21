@@ -26,6 +26,12 @@ Products: {
         },
     },
   },
+{
+  booking: {
+    allBookings: [], 
+    singleBooking: null, 
+  }
+}
 Reviews: {
     productReviews: {
       [productId]: {
