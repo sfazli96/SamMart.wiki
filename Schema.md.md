@@ -1,5 +1,3 @@
 ## Database Schema
-![image](https://user-images.githubusercontent.com/43709736/226682709-cd45cbe2-5a40-4b86-bc20-8032bee598bc.png)
+![image](https://user-images.githubusercontent.com/43709736/226698893-da3b0eb1-29bd-4461-b7ae-0d98bf7a01dd.png)
 
-## Database Schema (with products table only for seed data)
-![image](https://user-images.githubusercontent.com/43709736/226696081-81df8188-0244-4703-b868-c53776fb10b7.png)
