@@ -50,27 +50,30 @@ Sign Up
  Delete Prehistoric Animal Reviews
 - A logged-in user, may delete one of their own review that they see a listing within causing a refresh/redirect DELETE /api/reviews/:id
 
-## Prehistoric Products/Listings
- Create product 
-- A logged-in user can create/post a product of a prehistoric animal, POST /api/products
+## Prehistoric Booking 
+ Create a booking 
+- A logged-in user can create/post a booking of a prehistoric animal for a grooming salon, POST /api/products
 
- Get Prehistoric products/Listings
+ Get all Booking or their booking 
+- A logged-in user can get their current booking that they made or they can look at all the bookings.
+
+ Delete their booking 
+- A logged-in user can delete an existing booking that they ONLY own.
+
+
+## Products (Only read and get)
+ Get Prehistoric products/Listings 
 - A user whether logged in or not can still view the individual product, GET /api/products/:productId
 - A user whether logged in or not can still view ALL the products, GET /api/products
 
- Edit Prehistoric Products/Listings
-- A user ONLY when logged in can edit their own products and no one else, PUT /api/products/:productId
-
- Delete Prehistoric Products/Listings
-- A logged-in user may delete one of their own product that they see a listing without causing a refresh (only redirect to the home page). DELETE /api/listing/:id
 
 ## Shopping Cart 
  Create Cart
 - A logged-in user can create/post a product so it shows in the shopping cart. POST /api/order Same post route as Orders post table.
 
  Get Cart
-- A logged-in user can see what is in their shopping cart but if they press checkout then the cart is empty and they can't check out anything.
-- When a user is logged off as they are looking in their cart they CAN't checkout and purchase the order. GET /api/cart
+- A logged-in user can see what is in their shopping cart, but if they press checkout, the cart is empty and they can't check out anything.
+- When a user is logged off while looking in their cart they CAN't checkout and purchase the order. GET /api/cart
 
  Edit and Remove the Cart
 - Change the quantity in the cart and remove the product GET /api/cart/:id
