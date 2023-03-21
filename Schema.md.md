@@ -1,3 +1,3 @@
 ## Database Schema
-![image](https://user-images.githubusercontent.com/43709736/226698893-da3b0eb1-29bd-4461-b7ae-0d98bf7a01dd.png)
+![image](https://user-images.githubusercontent.com/43709736/226733159-90ed2162-3cce-4d60-9d53-f70c499064be.png)
 
