@@ -52,14 +52,14 @@ Sign Up
 
 ## Shopping Cart (2nd FULL CRUD)
  Create Cart
-- A logged-in user can create/post a product so it shows in the shopping cart. POST /api/order Same post route as Orders post table.
+- A logged-in user checkout a product or prehistoric animal that they want to buy so it shows in the shopping cart. POST /api/order Same post route as Orders post table.
 
  Get Cart
 - A logged-in user can see what is in their shopping cart, but if they press checkout, the cart is empty and they can't check out anything.
 - When a user is logged off while looking in their cart they CAN't checkout and purchase the order. GET /api/cart
 
  Edit and Remove the Cart
-- Change the quantity in the cart and remove the product GET /api/cart/:id
+- Change the quantity in the cart and remove the prehistoric product/animal GET /api/cart/:id
 
 ## Favorites (3rd feature)
  Create a Favorites 
