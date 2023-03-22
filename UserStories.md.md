@@ -85,10 +85,10 @@ Sign Up
 - A logged-in user can delete an existing booking that they ONLY own. DELETE /api/grooming/bookings/:id
 
 ## Products (Only read and get, seed data)
- Get Prehistoric products/Listings 
-- A user whether logged in or not can still view the individual product, GET /api/products/:productId
-- A user whether logged in or not can still view ALL the products, GET /api/products
-- A user can't edit or delete the product BUT they can make a review on it and add it to there favorites page.
+ Get Prehistoric products/Listings/animal
+- A user whether logged in or not can still view the individual product or prehistoric animals that they want to see, GET /api/products/:productId
+- A user whether logged in or not can still view ALL the products or prehistoric animals, GET /api/products
+- A user can't edit or delete the products or animals BUT they can make a review on it and add it to there favorites page.
 
 
 ## Search Prehistoric Animals(Bonus Partial)
